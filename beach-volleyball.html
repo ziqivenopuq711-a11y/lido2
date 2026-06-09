@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Beach Volleyball | Lido Bayside — Miami Beach</title>
+  <meta name="description" content="Play beach volleyball at Lido Bayside on Belle Isle, Miami Beach. Three professional sand courts with stunning bay views, weekly tournaments, coaching sessions, and casual drop-in play — open to all.">
+  <meta property="og:title" content="Beach Volleyball at Lido Bayside — Miami Beach">
+  <meta property="og:description" content="Three professional sand courts with stunning bay views. Weekly tournaments, private coaching, and open drop-in play at Lido Bayside, Miami Beach.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.lidobayside.com/beach-volleyball">
+  <meta property="og:image" content="Z72_2411.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Beach Volleyball at Lido Bayside">
+  <meta name="twitter:description" content="Three professional sand courts with bay views — weekly tournaments, coaching, and open play in Miami Beach.">
+  <link rel="canonical" href="https://www.lidobayside.com/beach-volleyball">
+  <link rel="stylesheet" href="lido-styles.css">
+  <style>
+    .court-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+    .court-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
+    .court-card-header {
+      background: var(--navy);
+      padding: 24px 28px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .court-number {
+      width: 48px; height: 48px;
+      background: var(--teal);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-heading);
+      font-size: 1.4rem;
+      color: var(--white);
+      flex-shrink: 0;
+    }
+    .court-card-header h3 { color: var(--white); margin: 0; }
+    .court-card-body { padding: 24px 28px; }
+    .court-card-body p { color: var(--text-light); font-size: .93rem; }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      background: var(--teal);
+      color: var(--white);
+      border-radius: 99px;
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .schedule-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+    .schedule-card {
+      background: var(--cream);
+      border-radius: var(--radius);
+      padding: 28px;
+      border-top: 4px solid var(--teal);
+    }
+    .schedule-card h4 { margin-bottom: 12px; color: var(--navy); }
+    .schedule-card p { font-size: .9rem; color: var(--text-light); }
+    .schedule-time {
+      font-weight: 700;
+      color: var(--teal);
+      font-size: .88rem;
+      margin-bottom: 6px;
+      display: block;
+    }
+    .rules-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 12px;
+    }
+    .rules-list li {
+      background: var(--white);
+      padding: 14px 18px;
+      border-radius: var(--radius);
+      font-size: .93rem;
+      color: var(--text);
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      box-shadow: 0 2px 8px rgba(0,0,0,.06);
+    }
+    .rules-list li::before {
+      content: "✓";
+      color: var(--teal);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .hero-volleyball {
+      min-height: 70vh;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ══════════════════ HEADER ══════════════════ -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="lido-home.html" class="site-logo" aria-label="Lido Bayside — Home">
+        Lido <span>Bayside</span>
+      </a>
+      <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+        <a href="lido-home.html">Overview</a>
+        <a href="pool.html">Pool</a>
+        <a href="beach-volleyball.html" class="active">Beach Volleyball</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="nav-cta">Reserve</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ══════════════════ HERO ══════════════════ -->
+  <section class="hero hero-volleyball" aria-label="Beach volleyball hero">
+    <div class="hero-bg" style="background-image: url('Z72_2411.jpg');"></div>
+    <div class="hero-content">
+      <span class="hero-eyebrow">Courts Open Daily · Belle Isle, Miami Beach</span>
+      <h1>Spike, Set, and Serve on the Bay</h1>
+      <p>Three professional-grade sand courts set against panoramic Biscayne Bay views. Whether you are a seasoned competitor or a first-timer looking for fun in the sun, Lido's courts are your perfect playground.</p>
+      <div class="hero-buttons">
+        <a href="contact.html" class="btn btn-primary">Book a Court</a>
+        <a href="#courts" class="btn btn-outline">See the Courts</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ SECTION 1 — INTRO ══════════════════ -->
+  <section class="section section-alt" id="courts" aria-labelledby="vb-intro-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Beach Volleyball at Lido</span>
+        <h2 id="vb-intro-heading">Miami's Most Scenic Courts</h2>
+        <p>There is no better backdrop for beach volleyball than the shimmering waters of Biscayne Bay. At Lido Bayside we have created a world-class facility that blends competitive sport with the relaxed energy of Miami Beach.</p>
+      </div>
+
+      <div class="split">
+        <div class="split-text">
+          <h2>Play Where the Pros Train</h2>
+          <p>Our three full-size FIVB-standard sand courts feature regulation nets, professional lighting for evening play, and meticulously maintained tournament-grade sand. The courts are surrounded by ample seating and direct access to the Lido bar — so you can refuel between sets without missing a moment of the action.</p>
+          <p>Courts are available for casual drop-in play, private bookings, corporate team-building events, and our renowned weekly tournaments. Every level of player is welcome here — from backyard enthusiasts to competitive athletes chasing the Florida circuit.</p>
+          <a href="contact.html" class="btn btn-primary">Reserve a Court</a>
+        </div>
+        <div class="split-img">
+          <img src="Z72_2411.jpg" alt="Beach volleyball courts at Lido Bayside with bay views" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ SECTION 2 — THE THREE COURTS ══════════════════ -->
+  <section class="section" aria-labelledby="courts-detail-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Our Facilities</span>
+        <h2 id="courts-detail-heading">Three Courts, Endless Possibilities</h2>
+      </div>
+      <div class="cards-grid">
+        <div class="court-card">
+          <div class="court-card-header">
+            <div class="court-number">1</div>
+            <h3>The Championship Court</h3>
+          </div>
+          <div class="court-card-body">
+            <span class="badge">Tournament Play</span>
+            <p>Our flagship court seats up to 200 spectators and hosts all official Lido Bayside tournaments and special events. Equipped with regulation FIVB nets, scoreboards, and professional LED lighting for night matches. The court is reserved for tournament use on weekends and available for private hire on weekdays.</p>
+          </div>
+        </div>
+        <div class="court-card">
+          <div class="court-card-header">
+            <div class="court-number">2</div>
+            <h3>The Training Court</h3>
+          </div>
+          <div class="court-card-body">
+            <span class="badge">Lessons &amp; Clinics</span>
+            <p>Dedicated to skill development, Court 2 is home to our coaching programme. Private lessons, group clinics, and youth workshops are held here daily. Our certified instructors — including former AVP and collegiate players — will refine your technique, serve accuracy, and game strategy, no matter your current level.</p>
+          </div>
+        </div>
+        <div class="court-card">
+          <div class="court-card-header">
+            <div class="court-number">3</div>
+            <h3>The Social Court</h3>
+          </div>
+          <div class="court-card-body">
+            <span class="badge">Open Drop-In Play</span>
+            <p>Court 3 is Lido's most relaxed and inclusive space — a rotating open court available for casual drop-in play every day from 9 am to dusk. No reservation needed. Just show up, join a game, and enjoy the bay breeze. Perfect for guests staying at The Standard Spa or locals looking for a spontaneous afternoon match.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ SECTION 3 — SCHEDULE ══════════════════ -->
+  <section class="section section-dark" aria-labelledby="schedule-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Weekly Schedule</span>
+        <h2 id="schedule-heading">Something for Every Level, Every Day</h2>
+        <p>From early-morning drills to late-night tournaments, our weekly programme keeps the courts alive all week long.</p>
+      </div>
+      <div class="schedule-grid">
+        <div class="schedule-card">
+          <h4>Monday &amp; Wednesday</h4>
+          <span class="schedule-time">7:00 am – 9:00 am</span>
+          <p>Morning Conditioning Clinic — cardiovascular drills, agility ladders, and sand-specific fitness for intermediate and advanced players.</p>
+          <span class="schedule-time" style="margin-top:10px;">6:00 pm – 8:00 pm</span>
+          <p>Beginner Crash Course — a two-hour intensive introduction for first-timers. All equipment provided.</p>
+        </div>
+        <div class="schedule-card">
+          <h4>Tuesday &amp; Thursday</h4>
+          <span class="schedule-time">8:00 am – 10:00 am</span>
+          <p>Technique Clinic — focus sessions on serving, passing, setting, and attacking with Lido's certified coaching staff.</p>
+          <span class="schedule-time" style="margin-top:10px;">7:00 pm – 9:00 pm</span>
+          <p>Intermediate Pick-Up League — organised doubles and quads games with rotating partners. Sign-up at the courts desk.</p>
+        </div>
+        <div class="schedule-card">
+          <h4>Friday Night Lights</h4>
+          <span class="schedule-time">6:00 pm – 10:00 pm</span>
+          <p>The week's most popular event — competitive doubles tournament under the LED lights with prizes, DJ, and post-game cocktails at the Lido bar. Registration required; limited spots available.</p>
+        </div>
+        <div class="schedule-card">
+          <h4>Weekend Open Courts</h4>
+          <span class="schedule-time">9:00 am – Sunset</span>
+          <p>All three courts open for drop-in play on Saturday and Sunday. No reservation needed for Court 3. Courts 1 and 2 available to hire by the hour. Equipment rental and cold drinks available at the courts kiosk.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ SECTION 4 — COACHING ══════════════════ -->
+  <section class="section section-alt" aria-labelledby="coaching-heading">
+    <div class="container">
+      <div class="split reverse">
+        <div class="split-text">
+          <h2 id="coaching-heading">Expert Coaching, Real Results</h2>
+          <p>Whether you dream of competing on the AVP circuit or simply want to hold your own at the next company outing, Lido's coaching team will take your game to the next level. Our instructors bring years of professional and collegiate experience to every session — and an infectious love of the sport.</p>
+          <p>Private 60-minute lessons are available seven days a week. Group clinics of up to six players offer a cost-effective alternative with the bonus of in-game practice. All programmes can be tailored for juniors (ages 8–16), adults, or corporate groups.</p>
+          <p>Package deals are available: purchase a block of five or ten lessons and save up to 20%. Equipment and complimentary towel service included with every booked session.</p>
+          <a href="contact.html" class="btn btn-primary">Book a Lesson</a>
+        </div>
+        <div class="split-img">
+          <img src="Z72_2504.jpg" alt="Beach volleyball coaching session at Lido Bayside" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ SECTION 5 — RULES & TIPS ══════════════════ -->
+  <section class="section" aria-labelledby="rules-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Court Etiquette</span>
+        <h2 id="rules-heading">A Few Simple Rules to Keep It Fun</h2>
+        <p>We want everyone — from first-timers to regulars — to have a great time on our courts. Please keep the following in mind.</p>
+      </div>
+      <ul class="rules-list" role="list">
+        <li>Court shoes or bare feet only — no hard-soled footwear on the sand.</li>
+        <li>Maximum 4 players per side during drop-in play on Court 3.</li>
+        <li>Rotate opponents every two sets to keep games moving and welcoming.</li>
+        <li>All players must check in at the courts desk before play.</li>
+        <li>Glass containers are not permitted on or around the courts.</li>
+        <li>Equipment rental (balls, nets, knee pads) available at the kiosk for $10/day.</li>
+        <li>Court 1 reservations must be cancelled at least 24 hours in advance.</li>
+        <li>Children under 12 must be supervised by an adult at all times.</li>
+        <li>Bring water — hydration stations located at each court corner.</li>
+        <li>Unsportsmanlike conduct will result in removal from the courts.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ══════════════════ FEATURES ══════════════════ -->
+  <div class="stats-band" role="region" aria-label="Beach volleyball statistics">
+    <div class="container">
+      <div class="stats-row">
+        <div>
+          <div class="stat-num">3</div>
+          <div class="stat-label">Professional Courts</div>
+        </div>
+        <div>
+          <div class="stat-num">FIVB</div>
+          <div class="stat-label">Standard Sand</div>
+        </div>
+        <div>
+          <div class="stat-num">5+</div>
+          <div class="stat-label">Certified Coaches</div>
+        </div>
+        <div>
+          <div class="stat-num">Weekly</div>
+          <div class="stat-label">Tournaments</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════ CTA BAND ══════════════════ -->
+  <div class="cta-band" role="region" aria-label="Call to action">
+    <div class="container">
+      <h2>Grab Your Teammates and Hit the Sand</h2>
+      <p>Courts are filling up fast. Reserve a court now or drop in when you are ready — we will be waiting for you on the sand.</p>
+      <a href="contact.html" class="btn btn-outline">Reserve a Court</a>
+    </div>
+  </div>
+
+  <!-- ══════════════════ FOOTER ══════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="site-logo">Lido <span>Bayside</span></div>
+          <p>A waterfront dining and lifestyle destination on Belle Isle, Miami Beach — open daily for breakfast, lunch, dinner, and the most beautiful sunsets in the city.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Explore</h5>
+          <a href="lido-home.html">Overview</a>
+          <a href="pool.html">Pool</a>
+          <a href="beach-volleyball.html">Beach Volleyball</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h5>Court Hours</h5>
+          <p style="color:rgba(255,255,255,.65);font-size:.88rem;line-height:1.8;">
+            Mon – Fri<br>7:00 am – 9:00 pm<br><br>
+            Sat – Sun<br>9:00 am – Sunset
+          </p>
+        </div>
+        <div class="footer-col">
+          <h5>Find Us</h5>
+          <address>
+            40 Island Ave<br>
+            Miami Beach, FL 33139<br><br>
+            <a href="tel:+13056734551">(305) 673-4551</a><br>
+            <a href="mailto:volleyball@lidobayside.com">volleyball@lidobayside.com</a>
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Lido Bayside Grill. All rights reserved.</span>
+        <span><a href="#">Privacy Policy</a> · <a href="#">Accessibility</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('nav-toggle');
+    const nav    = document.getElementById('main-nav');
+    toggle.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+  </script>
+</body>
+</html>

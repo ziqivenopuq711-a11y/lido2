@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Contact &amp; Reservations | Lido Bayside — Miami Beach</title>
+  <meta name="description" content="Contact Lido Bayside Grill, Miami Beach. Reserve a table for dining, book a pool cabana, or enquire about beach volleyball courts and private events. Located at 40 Island Ave, Belle Isle.">
+  <meta property="og:title" content="Contact &amp; Reservations — Lido Bayside, Miami Beach">
+  <meta property="og:description" content="Reserve a table, book a cabana, or enquire about our beach volleyball courts and private events at Lido Bayside on Belle Isle, Miami Beach.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.lidobayside.com/contact">
+  <meta property="og:image" content="Z72_2411.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contact &amp; Reservations — Lido Bayside">
+  <meta name="twitter:description" content="Reserve a table, book a cabana, or enquire about beach volleyball at Lido Bayside, Miami Beach.">
+  <link rel="canonical" href="https://www.lidobayside.com/contact">
+  <link rel="stylesheet" href="lido-styles.css">
+  <style>
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr 400px;
+      gap: 56px;
+      align-items: start;
+    }
+    .contact-sidebar {
+      position: sticky;
+      top: 100px;
+    }
+    .sidebar-card {
+      background: var(--navy);
+      color: var(--white);
+      border-radius: var(--radius);
+      padding: 32px;
+      margin-bottom: 20px;
+    }
+    .sidebar-card h4 {
+      color: var(--teal);
+      font-size: .78rem;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .sidebar-card p,
+    .sidebar-card address {
+      font-size: .9rem;
+      line-height: 1.8;
+      color: rgba(255,255,255,.75);
+      font-style: normal;
+    }
+    .sidebar-card a {
+      color: var(--teal);
+      transition: color var(--transition);
+    }
+    .sidebar-card a:hover { color: var(--white); }
+    .sidebar-hours tr td { font-size: .88rem; padding: 6px 0; border: none; }
+    .sidebar-hours tr td:first-child { color: rgba(255,255,255,.5); padding-right: 16px; }
+    .sidebar-hours tr td:last-child { color: rgba(255,255,255,.9); text-align: left; }
+    .tab-buttons {
+      display: flex;
+      gap: 0;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1.5px solid var(--border);
+      margin-bottom: 32px;
+    }
+    .tab-btn {
+      flex: 1;
+      padding: 13px;
+      background: var(--white);
+      border: none;
+      font-family: var(--font-body);
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      color: var(--text-light);
+      transition: background var(--transition), color var(--transition);
+    }
+    .tab-btn.active {
+      background: var(--teal);
+      color: var(--white);
+    }
+    .tab-btn:not(:last-child) { border-right: 1.5px solid var(--border); }
+    .form-panel { display: none; }
+    .form-panel.active { display: block; }
+    .form-success {
+      display: none;
+      background: #e6f9f5;
+      border: 1.5px solid var(--teal);
+      border-radius: var(--radius);
+      padding: 28px;
+      text-align: center;
+    }
+    .form-success h3 { color: var(--teal); margin-bottom: 10px; }
+    .map-placeholder {
+      background: linear-gradient(135deg, var(--navy), #1f8a8a);
+      border-radius: var(--radius);
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+      color: var(--white);
+      flex-direction: column;
+      gap: 10px;
+    }
+    .map-placeholder p {
+      font-size: .82rem;
+      color: rgba(255,255,255,.7);
+      margin: 0;
+    }
+    @media (max-width: 900px) {
+      .contact-layout { grid-template-columns: 1fr; }
+      .contact-sidebar { position: static; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ══════════════════ HEADER ══════════════════ -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="lido-home.html" class="site-logo" aria-label="Lido Bayside — Home">
+        Lido <span>Bayside</span>
+      </a>
+      <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+        <a href="lido-home.html">Overview</a>
+        <a href="pool.html">Pool</a>
+        <a href="beach-volleyball.html">Beach Volleyball</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="contact.html" class="nav-cta">Reserve</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ══════════════════ PAGE INTRO ══════════════════ -->
+  <div class="page-intro" role="region" aria-label="Page header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="lido-home.html">Home</a> / Contact &amp; Reservations
+      </nav>
+      <h1>Get in Touch</h1>
+      <p>Reserve your table, book a cabana, enquire about volleyball courts or private events — we are here to help make your visit unforgettable.</p>
+    </div>
+  </div>
+
+  <!-- ══════════════════ MAIN CONTENT ══════════════════ -->
+  <section class="section section-alt" aria-labelledby="contact-main-heading">
+    <div class="container">
+      <div class="contact-layout">
+
+        <!-- FORM PANEL -->
+        <div>
+          <h2 id="contact-main-heading" style="margin-bottom:24px;">Make a Reservation or Enquiry</h2>
+
+          <!-- Tabs -->
+          <div class="tab-buttons" role="tablist" aria-label="Reservation type">
+            <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="tab-dining" id="btn-dining">Dining</button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-pool" id="btn-pool">Pool / Cabana</button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-volleyball" id="btn-volleyball">Volleyball</button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-events" id="btn-events">Private Events</button>
+          </div>
+
+          <!-- Dining Form -->
+          <div class="form-panel active" id="tab-dining" role="tabpanel" aria-labelledby="btn-dining">
+            <form class="contact-form" novalidate aria-label="Dining reservation form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="d-first">First Name *</label>
+                  <input type="text" id="d-first" name="first_name" required autocomplete="given-name" placeholder="Maria">
+                </div>
+                <div class="form-group">
+                  <label for="d-last">Last Name *</label>
+                  <input type="text" id="d-last" name="last_name" required autocomplete="family-name" placeholder="Santos">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="d-email">Email *</label>
+                  <input type="email" id="d-email" name="email" required autocomplete="email" placeholder="maria@example.com">
+                </div>
+                <div class="form-group">
+                  <label for="d-phone">Phone</label>
+                  <input type="tel" id="d-phone" name="phone" autocomplete="tel" placeholder="(305) 000-0000">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="d-date">Preferred Date *</label>
+                  <input type="date" id="d-date" name="date" required>
+                </div>
+                <div class="form-group">
+                  <label for="d-time">Preferred Time *</label>
+                  <select id="d-time" name="time" required>
+                    <option value="">Select a time…</option>
+                    <option>8:00 AM</option><option>8:30 AM</option>
+                    <option>9:00 AM</option><option>9:30 AM</option>
+                    <option>10:00 AM</option><option>12:00 PM</option>
+                    <option>12:30 PM</option><option>1:00 PM</option>
+                    <option>1:30 PM</option><option>6:00 PM</option>
+                    <option>6:30 PM</option><option>7:00 PM</option>
+                    <option>7:30 PM</option><option>8:00 PM</option>
+                    <option>8:30 PM</option><option>9:00 PM</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="d-party">Party Size *</label>
+                <select id="d-party" name="party_size" required>
+                  <option value="">Select…</option>
+                  <option>1 person</option><option>2 people</option>
+                  <option>3 people</option><option>4 people</option>
+                  <option>5 people</option><option>6 people</option>
+                  <option>7–10 people</option><option>11+ people</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="d-notes">Special Requests</label>
+                <textarea id="d-notes" name="notes" placeholder="Allergies, dietary requirements, special occasions…"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Request Reservation</button>
+            </form>
+          </div>
+
+          <!-- Pool Form -->
+          <div class="form-panel" id="tab-pool" role="tabpanel" aria-labelledby="btn-pool">
+            <form class="contact-form" novalidate aria-label="Pool and cabana reservation form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="p-first">First Name *</label>
+                  <input type="text" id="p-first" name="first_name" required autocomplete="given-name" placeholder="Carlos">
+                </div>
+                <div class="form-group">
+                  <label for="p-last">Last Name *</label>
+                  <input type="text" id="p-last" name="last_name" required autocomplete="family-name" placeholder="Rivera">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="p-email">Email *</label>
+                  <input type="email" id="p-email" name="email" required autocomplete="email">
+                </div>
+                <div class="form-group">
+                  <label for="p-date">Visit Date *</label>
+                  <input type="date" id="p-date" name="date" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="p-package">Package *</label>
+                <select id="p-package" name="package" required>
+                  <option value="">Select a package…</option>
+                  <option>Day Pass — $40 per person</option>
+                  <option>Bay Cabana — $250 (up to 4 guests)</option>
+                  <option>Lido Suite Cabana — $450 (up to 6 guests)</option>
+                  <option>Group Pavilion — $800 (up to 12 guests)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="p-guests">Number of Guests *</label>
+                <input type="number" id="p-guests" name="guests" min="1" max="12" required placeholder="2">
+              </div>
+              <div class="form-group">
+                <label for="p-notes">Additional Information</label>
+                <textarea id="p-notes" name="notes" placeholder="Special occasions, dietary requirements, or any other details…"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Request Pool Booking</button>
+            </form>
+          </div>
+
+          <!-- Volleyball Form -->
+          <div class="form-panel" id="tab-volleyball" role="tabpanel" aria-labelledby="btn-volleyball">
+            <form class="contact-form" novalidate aria-label="Beach volleyball booking form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="v-name">Full Name *</label>
+                  <input type="text" id="v-name" name="name" required autocomplete="name" placeholder="Alex Fernandez">
+                </div>
+                <div class="form-group">
+                  <label for="v-email">Email *</label>
+                  <input type="email" id="v-email" name="email" required autocomplete="email">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="v-date">Preferred Date *</label>
+                  <input type="date" id="v-date" name="date" required>
+                </div>
+                <div class="form-group">
+                  <label for="v-time">Preferred Time *</label>
+                  <select id="v-time" name="time" required>
+                    <option value="">Select…</option>
+                    <option>7:00 AM – 9:00 AM</option>
+                    <option>9:00 AM – 11:00 AM</option>
+                    <option>11:00 AM – 1:00 PM</option>
+                    <option>1:00 PM – 3:00 PM</option>
+                    <option>3:00 PM – 5:00 PM</option>
+                    <option>5:00 PM – 7:00 PM</option>
+                    <option>7:00 PM – 9:00 PM</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="v-type">Booking Type *</label>
+                <select id="v-type" name="booking_type" required>
+                  <option value="">Select…</option>
+                  <option>Private Court Hire (1 hour)</option>
+                  <option>Private Lesson (60 min)</option>
+                  <option>Group Clinic (up to 6 players)</option>
+                  <option>Tournament Entry (Friday Night Lights)</option>
+                  <option>Corporate Team Event</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="v-players">Number of Players</label>
+                <input type="number" id="v-players" name="players" min="1" max="12" placeholder="2">
+              </div>
+              <div class="form-group">
+                <label for="v-notes">Experience Level &amp; Notes</label>
+                <textarea id="v-notes" name="notes" placeholder="Beginner / Intermediate / Advanced — any other details…"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Request Volleyball Booking</button>
+            </form>
+          </div>
+
+          <!-- Private Events Form -->
+          <div class="form-panel" id="tab-events" role="tabpanel" aria-labelledby="btn-events">
+            <form class="contact-form" novalidate aria-label="Private events enquiry form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="e-name">Contact Name *</label>
+                  <input type="text" id="e-name" name="name" required autocomplete="name">
+                </div>
+                <div class="form-group">
+                  <label for="e-company">Company / Organisation</label>
+                  <input type="text" id="e-company" name="company" autocomplete="organization">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="e-email">Email *</label>
+                  <input type="email" id="e-email" name="email" required autocomplete="email">
+                </div>
+                <div class="form-group">
+                  <label for="e-phone">Phone *</label>
+                  <input type="tel" id="e-phone" name="phone" required autocomplete="tel">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="e-date">Event Date *</label>
+                  <input type="date" id="e-date" name="date" required>
+                </div>
+                <div class="form-group">
+                  <label for="e-guests">Expected Guests *</label>
+                  <input type="number" id="e-guests" name="guests" min="10" placeholder="50" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="e-type">Event Type *</label>
+                <select id="e-type" name="event_type" required>
+                  <option value="">Select…</option>
+                  <option>Birthday Party</option>
+                  <option>Corporate Dinner</option>
+                  <option>Team Building</option>
+                  <option>Wedding Reception</option>
+                  <option>Cocktail Reception</option>
+                  <option>Brand Activation</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="e-details">Event Details &amp; Budget Range</label>
+                <textarea id="e-details" name="details" placeholder="Tell us about your vision, any special requirements, and your approximate budget…"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Submit Enquiry</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- SIDEBAR -->
+        <aside class="contact-sidebar" aria-label="Contact information">
+          <div class="sidebar-card">
+            <h4>Location</h4>
+            <address>
+              40 Island Ave<br>
+              Belle Isle<br>
+              Miami Beach, FL 33139
+            </address>
+            <div class="map-placeholder" style="margin-top:16px;">
+              📍
+              <p>40 Island Ave, Miami Beach</p>
+            </div>
+          </div>
+          <div class="sidebar-card">
+            <h4>Hours</h4>
+            <table class="sidebar-hours" aria-label="Operating hours">
+              <tbody>
+                <tr><td>Mon – Fri</td><td>8:00 am – Midnight</td></tr>
+                <tr><td>Sat – Sun</td><td>8:00 am – Midnight</td></tr>
+                <tr><td>Pool</td><td>8:00 am – 10:00 pm</td></tr>
+                <tr><td>Courts</td><td>7:00 am – 9:00 pm</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="sidebar-card">
+            <h4>Contact Directly</h4>
+            <p>
+              <strong>Dining &amp; General</strong><br>
+              <a href="tel:+13056734551">(305) 673-4551</a><br>
+              <a href="mailto:info@lidobayside.com">info@lidobayside.com</a>
+            </p>
+            <p style="margin-top:12px;">
+              <strong>Pool &amp; Cabanas</strong><br>
+              <a href="mailto:pool@lidobayside.com">pool@lidobayside.com</a>
+            </p>
+            <p style="margin-top:12px;">
+              <strong>Beach Volleyball</strong><br>
+              <a href="mailto:volleyball@lidobayside.com">volleyball@lidobayside.com</a>
+            </p>
+            <p style="margin-top:12px;">
+              <strong>Private Events</strong><br>
+              <a href="mailto:events@lidobayside.com">events@lidobayside.com</a>
+            </p>
+          </div>
+          <div class="sidebar-card">
+            <h4>Parking &amp; Access</h4>
+            <p>Complimentary valet available Thursday – Sunday evenings. Self-parking available at the Belle Isle parking garage (3 min walk). Water taxi from South Beach available on request.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ INFO CARDS ══════════════════ -->
+  <section class="section" aria-labelledby="info-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Good to Know</span>
+        <h2 id="info-heading">Before You Arrive</h2>
+      </div>
+      <div class="info-cards">
+        <div class="info-card">
+          <h4>Reservations Policy</h4>
+          <p>We strongly recommend reserving in advance for dinner and weekend lunch. Walk-ins are welcome at the bar. Dining reservations are held for 15 minutes past the booked time.</p>
+        </div>
+        <div class="info-card">
+          <h4>Cancellations</h4>
+          <p>Dining: cancel up to 2 hours before. Cabanas: cancel 48 hours before for a full refund. Court reservations: 24-hour notice required. Late cancellations may incur a fee.</p>
+        </div>
+        <div class="info-card">
+          <h4>Dress Code</h4>
+          <p>Smart-casual for the restaurant and terrace in the evenings. Resort-casual (swimwear with cover-up) is welcome at the pool and courts during the day. No wet swimwear inside the restaurant.</p>
+        </div>
+        <div class="info-card">
+          <h4>Private Events</h4>
+          <p>Lido's full venue is available for exclusive hire. Our events team will work with you to create a custom food, beverage, and entertainment programme tailored to your group.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ FOOTER ══════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="site-logo">Lido <span>Bayside</span></div>
+          <p>A waterfront dining and lifestyle destination on Belle Isle, Miami Beach — open daily for breakfast, lunch, dinner, and the most beautiful sunsets in the city.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Explore</h5>
+          <a href="lido-home.html">Overview</a>
+          <a href="pool.html">Pool</a>
+          <a href="beach-volleyball.html">Beach Volleyball</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h5>Hours</h5>
+          <p style="color:rgba(255,255,255,.65);font-size:.88rem;line-height:1.8;">
+            Monday – Sunday<br>8:00 am – Midnight
+          </p>
+        </div>
+        <div class="footer-col">
+          <h5>Find Us</h5>
+          <address>
+            40 Island Ave<br>
+            Miami Beach, FL 33139<br><br>
+            <a href="tel:+13056734551">(305) 673-4551</a><br>
+            <a href="mailto:info@lidobayside.com">info@lidobayside.com</a>
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Lido Bayside Grill. All rights reserved.</span>
+        <span><a href="#">Privacy Policy</a> · <a href="#">Accessibility</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile nav toggle
+    const toggle = document.getElementById('nav-toggle');
+    const nav    = document.getElementById('main-nav');
+    toggle.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+
+    // Tab switching
+    const tabBtns   = document.querySelectorAll('.tab-btn');
+    const tabPanels = document.querySelectorAll('.form-panel');
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabBtns.forEach(b => { b.classList.remove('active'); b.setAttribute('aria-selected', 'false'); });
+        tabPanels.forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
+        document.getElementById(btn.getAttribute('aria-controls')).classList.add('active');
+      });
+    });
+
+    // Form submission demo
+    document.querySelectorAll('form').forEach(form => {
+      form.addEventListener('submit', e => {
+        e.preventDefault();
+        const panel = form.closest('.form-panel');
+        form.style.display = 'none';
+        const success = document.createElement('div');
+        success.className = 'form-success';
+        success.style.display = 'block';
+        success.innerHTML = '<h3>✓ Request Received</h3><p>Thank you! A member of the Lido team will confirm your reservation within 24 hours. We look forward to welcoming you to the bay.</p>';
+        panel.appendChild(success);
+      });
+    });
+  </script>
+</body>
+</html>

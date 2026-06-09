@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Pool &amp; Spa | Lido Bayside — Miami Beach</title>
+  <meta name="description" content="Escape to the Lido Bayside resort pool on Belle Isle, Miami Beach. Heated infinity-edge pool, private cabanas, poolside food and cocktail service, and spa treatments in a lush tropical setting.">
+  <meta property="og:title" content="Pool &amp; Spa at Lido Bayside — Miami Beach">
+  <meta property="og:description" content="Heated infinity-edge pool, private cabanas, and full poolside service at Lido Bayside, Belle Isle, Miami Beach. Day passes and memberships available.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.lidobayside.com/pool">
+  <meta property="og:image" content="Z72_2504.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pool &amp; Spa at Lido Bayside">
+  <meta name="twitter:description" content="Heated infinity-edge pool, private cabanas, and full poolside service in Miami Beach.">
+  <link rel="canonical" href="https://www.lidobayside.com/pool">
+  <link rel="stylesheet" href="lido-styles.css">
+  <style>
+    .cabana-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px;
+    }
+    .cabana-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+    .cabana-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
+    .cabana-header {
+      padding: 28px;
+      text-align: center;
+    }
+    .cabana-icon { font-size: 2.8rem; margin-bottom: 12px; display: block; }
+    .cabana-header h3 { margin-bottom: 8px; }
+    .cabana-price {
+      font-family: var(--font-heading);
+      font-size: 1.6rem;
+      color: var(--teal);
+      margin-bottom: 4px;
+    }
+    .cabana-period { font-size: .8rem; color: var(--text-light); }
+    .cabana-divider { height: 1px; background: var(--border); margin: 0; }
+    .cabana-perks {
+      padding: 20px 28px;
+      list-style: none;
+      font-size: .9rem;
+      color: var(--text-light);
+    }
+    .cabana-perks li {
+      padding: 6px 0;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      gap: 10px;
+    }
+    .cabana-perks li:last-child { border-bottom: none; }
+    .cabana-perks li::before {
+      content: "✦";
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+    .cabana-cta { padding: 16px 28px; }
+    .cabana-cta .btn { width: 100%; text-align: center; display: block; }
+
+    .pool-feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+    }
+    .pool-feature {
+      background: var(--cream);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      text-align: center;
+      border-bottom: 4px solid var(--teal);
+    }
+    .pool-feature .icon { font-size: 2.2rem; margin-bottom: 12px; display: block; }
+    .pool-feature h4 { margin-bottom: 8px; }
+    .pool-feature p { font-size: .88rem; color: var(--text-light); }
+
+    .menu-highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .menu-item {
+      background: rgba(255,255,255,.08);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      border-left: 3px solid var(--gold);
+    }
+    .menu-item h4 { color: var(--white); margin-bottom: 6px; font-size: 1rem; }
+    .menu-item p  { color: rgba(255,255,255,.65); font-size: .88rem; }
+    .menu-item .price {
+      font-family: var(--font-heading);
+      color: var(--gold);
+      font-size: 1.1rem;
+      margin-top: 10px;
+    }
+
+    .hero-pool { min-height: 70vh; }
+  </style>
+</head>
+<body>
+
+  <!-- ══════════════════ HEADER ══════════════════ -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="lido-home.html" class="site-logo" aria-label="Lido Bayside — Home">
+        Lido <span>Bayside</span>
+      </a>
+      <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+        <a href="lido-home.html">Overview</a>
+        <a href="pool.html" class="active">Pool</a>
+        <a href="beach-volleyball.html">Beach Volleyball</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="nav-cta">Reserve</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ══════════════════ HERO ══════════════════ -->
+  <section class="hero hero-pool" aria-label="Pool hero">
+    <div class="hero-bg" style="background-image: url('Z72_2504.jpg');"></div>
+    <div class="hero-content">
+      <span class="hero-eyebrow">Resort Pool · Belle Isle, Miami Beach</span>
+      <h1>Dive Into Paradise</h1>
+      <p>Float weightlessly in our heated infinity-edge pool while the shimmering waters of Biscayne Bay stretch out before you. Private cabanas, cool cocktails, and world-class service — all at the edge of the bay.</p>
+      <div class="hero-buttons">
+        <a href="contact.html" class="btn btn-primary">Reserve a Cabana</a>
+        <a href="#pool-info" class="btn btn-outline">Pool Details</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ SECTION 1 — POOL OVERVIEW ══════════════════ -->
+  <section id="pool-info" class="section section-alt" aria-labelledby="pool-overview-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">The Lido Pool</span>
+        <h2 id="pool-overview-heading">Miami Beach's Most Coveted Pool Deck</h2>
+        <p>A sanctuary of calm and luxury just steps from the bay — the Lido pool experience is unlike anything else in Miami Beach.</p>
+      </div>
+
+      <div class="split">
+        <div class="split-text">
+          <h2>An Oasis on the Bay</h2>
+          <p>Our heated infinity-edge pool was designed to blur the line between the water in front of you and the bay beyond it. At 25 metres long with a striking mosaic floor in Lido's signature teal and navy, the pool is both functional for laps and spectacular for a leisurely float with a frozen mojito in hand.</p>
+          <p>The pool deck features over 60 cushioned sun loungers, lush tropical landscaping with mature palms and hibiscus, a dedicated shallow entry zone for families, and a swim-up bar serving our full cocktail menu. Temperature is maintained at a comfortable 82°F year-round, so there is never a bad day for a dip at Lido.</p>
+          <a href="contact.html" class="btn btn-primary">Book Your Day Pass</a>
+        </div>
+        <div class="split-img">
+          <img src="Z72_2504.jpg" alt="Lido Bayside infinity pool with bay views at sunset" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ SECTION 2 — POOL FEATURES ══════════════════ -->
+  <section class="section" aria-labelledby="pool-features-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Pool Amenities</span>
+        <h2 id="pool-features-heading">Everything You Need for the Perfect Day</h2>
+      </div>
+      <div class="pool-feature-grid">
+        <div class="pool-feature">
+          <span class="icon">♾️</span>
+          <h4>Infinity Edge Design</h4>
+          <p>The pool's infinity edge creates a seamless visual connection with Biscayne Bay, delivering breathtaking views from every corner of the deck.</p>
+        </div>
+        <div class="pool-feature">
+          <span class="icon">🌡️</span>
+          <h4>Heated Year-Round</h4>
+          <p>Maintained at 82°F (28°C) throughout the year so every season is pool season at Lido Bayside.</p>
+        </div>
+        <div class="pool-feature">
+          <span class="icon">🍹</span>
+          <h4>Swim-Up Bar</h4>
+          <p>Our swim-up bar serves the full cocktail menu, fresh juices, and light bites — so you never have to leave the water to refuel.</p>
+        </div>
+        <div class="pool-feature">
+          <span class="icon">🌴</span>
+          <h4>Private Cabanas</h4>
+          <p>Eight fully equipped private cabanas with shade canopies, plush loungers, personal fans, and dedicated F&amp;B service. Available by advance reservation.</p>
+        </div>
+        <div class="pool-feature">
+          <span class="icon">🧴</span>
+          <h4>Towel &amp; Amenity Service</h4>
+          <p>Complimentary towels, reef-safe sunscreen, and chilled water are provided at the pool deck kiosk for all guests. Locker rooms adjacent.</p>
+        </div>
+        <div class="pool-feature">
+          <span class="icon">🧘</span>
+          <h4>Poolside Yoga</h4>
+          <p>Daily yoga sessions on the pool terrace at 7:30 am — a serene start to the day with bay views and gentle sea breezes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ SECTION 3 — CABANA PACKAGES ══════════════════ -->
+  <section class="section section-dark" aria-labelledby="cabana-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Cabana Packages</span>
+        <h2 id="cabana-heading">Reserve Your Private Oasis</h2>
+        <p>Elevate your pool day with a private cabana. All packages include a food and beverage minimum, so you can spend the day eating, drinking, and doing absolutely nothing — and feel great about it.</p>
+      </div>
+      <div class="cabana-grid">
+        <div class="cabana-card">
+          <div class="cabana-header">
+            <span class="cabana-icon">🏖️</span>
+            <h3>Bay Cabana</h3>
+            <div class="cabana-price">$250</div>
+            <div class="cabana-period">per day · up to 4 guests</div>
+          </div>
+          <hr class="cabana-divider">
+          <ul class="cabana-perks">
+            <li>Two plush lounge chairs + daybed</li>
+            <li>$150 F&amp;B credit included</li>
+            <li>Dedicated server all day</li>
+            <li>Complimentary towels &amp; sunscreen</li>
+            <li>Premium pool access</li>
+          </ul>
+          <div class="cabana-cta">
+            <a href="contact.html" class="btn btn-primary">Reserve Now</a>
+          </div>
+        </div>
+        <div class="cabana-card" style="border: 2px solid var(--gold);">
+          <div class="cabana-header" style="background: var(--navy); color: var(--white);">
+            <span class="cabana-icon">⭐</span>
+            <h3 style="color:var(--white);">Lido Suite Cabana</h3>
+            <div class="cabana-price">$450</div>
+            <div class="cabana-period" style="color:rgba(255,255,255,.6);">per day · up to 6 guests</div>
+          </div>
+          <hr class="cabana-divider">
+          <ul class="cabana-perks">
+            <li>Premium bayfront position</li>
+            <li>$300 F&amp;B credit included</li>
+            <li>Welcome bottle of rosé on arrival</li>
+            <li>Personal butler service</li>
+            <li>Priority restaurant reservation</li>
+            <li>Complimentary towels, robes &amp; amenities</li>
+          </ul>
+          <div class="cabana-cta">
+            <a href="contact.html" class="btn btn-gold">Reserve Now</a>
+          </div>
+        </div>
+        <div class="cabana-card">
+          <div class="cabana-header">
+            <span class="cabana-icon">🎉</span>
+            <h3>Group Pavilion</h3>
+            <div class="cabana-price">$800</div>
+            <div class="cabana-period">per day · up to 12 guests</div>
+          </div>
+          <hr class="cabana-divider">
+          <ul class="cabana-perks">
+            <li>Exclusive shaded pavilion structure</li>
+            <li>$600 F&amp;B credit included</li>
+            <li>Custom menu and curated cocktail package</li>
+            <li>Two dedicated servers + host</li>
+            <li>Bluetooth sound system</li>
+            <li>Ideal for birthdays &amp; celebrations</li>
+          </ul>
+          <div class="cabana-cta">
+            <a href="contact.html" class="btn btn-primary">Reserve Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ SECTION 4 — POOLSIDE MENU ══════════════════ -->
+  <section class="section section-dark" aria-labelledby="pool-menu-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Poolside Menu Highlights</span>
+        <h2 id="pool-menu-heading">Eat Well, Stay Cool</h2>
+        <p>Our poolside menu is light, fresh, and perfectly suited for a day in the sun. Order from your lounger and have it delivered to wherever you are resting.</p>
+      </div>
+      <div class="menu-highlights">
+        <div class="menu-item">
+          <h4>Ceviche Verde</h4>
+          <p>Fresh Florida snapper, avocado, tomatillo, jalapeño, and house-made corn tortilla chips.</p>
+          <div class="price">$22</div>
+        </div>
+        <div class="menu-item">
+          <h4>Bay Shrimp Tacos</h4>
+          <p>Crispy gulf shrimp, mango slaw, chipotle crema, in warm flour tortillas.</p>
+          <div class="price">$24</div>
+        </div>
+        <div class="menu-item">
+          <h4>Watermelon &amp; Feta</h4>
+          <p>Chilled watermelon, Greek feta, fresh mint, toasted pepitas, and aged balsamic.</p>
+          <div class="price">$16</div>
+        </div>
+        <div class="menu-item">
+          <h4>Frozen Lido Mojito</h4>
+          <p>Blended white rum, fresh mint, lime, cane sugar, and a float of aged rum.</p>
+          <div class="price">$18</div>
+        </div>
+        <div class="menu-item">
+          <h4>Acaí Bowl</h4>
+          <p>Organic acaí, fresh tropical fruit, house-made granola, coconut flakes, and honey.</p>
+          <div class="price">$19</div>
+        </div>
+        <div class="menu-item">
+          <h4>Lobster BLT</h4>
+          <p>Maine lobster, applewood-smoked bacon, heirloom tomato, bibb lettuce on brioche toast.</p>
+          <div class="price">$38</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ SECTION 5 — ACCESS & HOURS ══════════════════ -->
+  <section class="section section-alt" aria-labelledby="access-heading">
+    <div class="container">
+      <div class="split">
+        <div class="split-text">
+          <h2 id="access-heading">Pool Access &amp; Hours</h2>
+          <p>The Lido pool is open to hotel guests, cabana reservations, and day pass holders. Day passes grant access to the pool, sun loungers (first-come, first-served), towel service, and the swim-up bar — no cabana required.</p>
+          <p>Day passes are available daily from 10 am and must be purchased in advance online or at the Lido Pool Desk. Passes are limited to maintain an exclusive, uncrowded atmosphere. We recommend booking 48 hours ahead, especially on weekends.</p>
+          <table class="hours-table" style="margin-top:20px;" aria-label="Pool hours">
+            <tbody>
+              <tr><td>Monday – Friday</td><td>8:00 am – 9:00 pm</td></tr>
+              <tr><td>Saturday – Sunday</td><td>8:00 am – 10:00 pm</td></tr>
+              <tr><td>Poolside Bar</td><td>10:00 am – Close</td></tr>
+              <tr><td>Morning Yoga</td><td>7:30 am daily</td></tr>
+              <tr><td>Day Pass Price</td><td>$40 per person</td></tr>
+            </tbody>
+          </table>
+          <a href="contact.html" class="btn btn-primary" style="margin-top:24px;">Buy a Day Pass</a>
+        </div>
+        <div class="split-img">
+          <img src="Z72_2411.jpg" alt="Pool deck and bay view at Lido Bayside" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ STATS ══════════════════ -->
+  <div class="stats-band" role="region" aria-label="Pool statistics">
+    <div class="container">
+      <div class="stats-row">
+        <div>
+          <div class="stat-num">25m</div>
+          <div class="stat-label">Infinity Pool</div>
+        </div>
+        <div>
+          <div class="stat-num">82°F</div>
+          <div class="stat-label">Year-Round Temp</div>
+        </div>
+        <div>
+          <div class="stat-num">8</div>
+          <div class="stat-label">Private Cabanas</div>
+        </div>
+        <div>
+          <div class="stat-num">60+</div>
+          <div class="stat-label">Sun Loungers</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════ CTA BAND ══════════════════ -->
+  <div class="cta-band" role="region" aria-label="Call to action">
+    <div class="container">
+      <h2>Your Perfect Pool Day Awaits</h2>
+      <p>Reserve a cabana or grab a day pass before they sell out. Limited spots available daily to ensure the most relaxing experience.</p>
+      <a href="contact.html" class="btn btn-outline">Reserve Now</a>
+    </div>
+  </div>
+
+  <!-- ══════════════════ FOOTER ══════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="site-logo">Lido <span>Bayside</span></div>
+          <p>A waterfront dining and lifestyle destination on Belle Isle, Miami Beach — open daily for breakfast, lunch, dinner, and the most beautiful sunsets in the city.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Explore</h5>
+          <a href="lido-home.html">Overview</a>
+          <a href="pool.html">Pool</a>
+          <a href="beach-volleyball.html">Beach Volleyball</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h5>Pool Hours</h5>
+          <p style="color:rgba(255,255,255,.65);font-size:.88rem;line-height:1.8;">
+            Mon – Fri<br>8:00 am – 9:00 pm<br><br>
+            Sat – Sun<br>8:00 am – 10:00 pm
+          </p>
+        </div>
+        <div class="footer-col">
+          <h5>Find Us</h5>
+          <address>
+            40 Island Ave<br>
+            Miami Beach, FL 33139<br><br>
+            <a href="tel:+13056734551">(305) 673-4551</a><br>
+            <a href="mailto:pool@lidobayside.com">pool@lidobayside.com</a>
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Lido Bayside Grill. All rights reserved.</span>
+        <span><a href="#">Privacy Policy</a> · <a href="#">Accessibility</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('nav-toggle');
+    const nav    = document.getElementById('main-nav');
+    toggle.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+  </script>
+</body>
+</html>
